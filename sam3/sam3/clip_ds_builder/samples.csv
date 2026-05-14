@@ -1,0 +1,21 @@
+image_path,category,sam_prompt
+input_images/1.jpg,hand_only,fist
+input_images/2.jpg,held_object,hand holding cards
+input_images/3.jpg,hand_only,hand
+input_images/4.jpg,held_object,hand holding jenga block
+input_images/5.jpg,object_only,jenga tower
+input_images/6.jpg,object_only,glasses
+input_images/7.jpg,held_object,hand holding bottle
+input_images/8.jpg,held_object,hand holding glue gun
+input_images/9.jpg,held_object,hand holding pen
+input_images/10.jpg,hand_only,hand
+input_images/11.jpg,hand_only,hand
+input_images/12.jpg,hand_only,hand
+input_images/13.jpg,object_only,chair
+input_images/14.jpg,object_only,kitchen robot
+input_images/15.jpg,object_only,milk
+input_images/16.jpg,background,background
+input_images/17.jpg,background,background
+input_images/18.jpg,background,background
+input_images/19.jpg,background,background
+input_images/20.jpg,background,background

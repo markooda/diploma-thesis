@@ -1,0 +1,58 @@
+webapp/
+notes1.md
+notes2.md
+
+# Python caches/build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.cache/
+build/
+dist/
+
+# Environments and local config
+.env
+.venv/
+venv/
+env/
+*.log
+
+# Jupyter/editor/OS noise
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets and dataset symlinks
+HOIST_REPO/HOISTFormer/data/
+sam3/sam3/clip_ds_builder/input_images/
+sam3/sam3/clip_ds_builder/outputs/
+
+# Model weights/checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+sam3/sam3/checkpoints/
+HOIST_REPO/HOISTFormer/pretrained_models/
+
+# Generated outputs/results
+clip/outputs/
+HOIST_REPO/HOISTFormer/output_results/
+runs/
+logs/
+tensorboard/
+
+# Generated result files
+yolo/yolo_result.jpg
+clip/clip_results.csv
