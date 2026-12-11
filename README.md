@@ -9,6 +9,8 @@ The state of the art of computer vision allows for relatively effective segmenta
 
 - `main.pdf` contains the current version of the thesis
 
+- My modification of DCSM CLIP can be found [here](https://github.com/markooda/DCSM-hand-held-objects)
+
 ## Setup
 
 - weights currently not provided
